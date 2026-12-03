@@ -1,21 +1,14 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Search, SearchX } from "lucide-react";
-import { api } from "../lib/api";
+import { CATEGORIES, PRODUCTS } from "../data/catalog";
 import { ProductCard } from "../components/ProductCard";
 
 export default function Catalogo() {
   const [params, setParams] = useSearchParams();
   const activeCat = params.get("cat") || "all";
-  const [categories, setCategories] = useState([]);
-  const [products, setProducts] = useState(null);
   const [search, setSearch] = useState("");
-
-  useEffect(() => {
-    api.get("/categories").then(({ data }) => setCategories(data)).catch(() => {});
-    api.get("/products").then(({ data }) => setProducts(data)).catch(() => setProducts([]));
-  }, []);
 
   const setCategory = (key) => {
     if (key === "all") setParams({}, { replace: true });
@@ -23,23 +16,18 @@ export default function Catalogo() {
   };
 
   const tabs = useMemo(
-    () => [
-      { key: "all", name: "TODOS LOS PRODUCTOS" },
-      ...categories.map((c) => ({ key: c.key, name: c.name })),
-    ],
-    [categories]
+    () => [{ key: "all", name: "TODOS LOS PRODUCTOS" }, ...CATEGORIES.map((c) => ({ key: c.key, name: c.name }))],
+    []
   );
 
   const filtered = useMemo(() => {
-    if (!products) return null;
-    let list = activeCat === "all" ? products : products.filter((p) => p.category_key === activeCat);
+    let list = activeCat === "all" ? PRODUCTS : PRODUCTS.filter((p) => p.category_key === activeCat);
     const q = search.trim().toLowerCase();
     if (q) list = list.filter((p) => `${p.name} ${p.description}`.toLowerCase().includes(q));
     return list;
-  }, [products, activeCat, search]);
+  }, [activeCat, search]);
 
-  const countFor = (key) =>
-    !products ? 0 : key === "all" ? products.length : products.filter((p) => p.category_key === key).length;
+  const countFor = (key) => (key === "all" ? PRODUCTS.length : PRODUCTS.filter((p) => p.category_key === key).length);
 
   return (
     <div className="mx-auto max-w-7xl px-6 pt-36 pb-24 lg:pt-44">
@@ -87,13 +75,7 @@ export default function Catalogo() {
         </div>
       </div>
 
-      {filtered === null ? (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {[...Array(6)].map((_, i) => (
-            <div key={i} className="h-96 animate-pulse rounded-xl border border-gold/15 bg-forest-deep/60" />
-          ))}
-        </div>
-      ) : filtered.length === 0 ? (
+      {filtered.length === 0 ? (
         <div className="flex flex-col items-center gap-4 py-24 text-center" data-testid="catalogo-empty-state">
           <SearchX size={40} className="text-gold/50" />
           <p className="font-display text-xl text-cream/85">No encontramos ese producto</p>

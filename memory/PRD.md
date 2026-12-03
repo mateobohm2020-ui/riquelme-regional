@@ -26,9 +26,13 @@ Tienda online profesional, moderna y elegante para PRODUCTOS REGIONALES DON RIQU
 - Cliente final: navega desde el celular, filtra por categoría, arma su pedido y lo confirma por WhatsApp.
 - Don Riquelme (dueño): entra a /admin, actualiza precios y stock, ve pedidos entrantes y cambia su estado, ajusta el número de WhatsApp y pega la URL de su logo definitivo.
 
+## Cambio de arquitectura (2026-12-03)
+- El frontend pasó a ser 100% local: productos, fotos, precios, categorías y número de WhatsApp viven en `frontend/src/data/catalog.js` (sin llamadas al backend ni a MongoDB).
+- El carrito envía el pedido directo por WhatsApp (sin guardar en la base).
+- El panel de admin y el backend quedan en el código pero no se usan; toda la gestión del catálogo se hace editando `catalog.js` y subiendo a GitHub.
+
 ## Pendientes / backlog
-- P1: Subir logo definitivo (hoy por URL en Ajustes; luego podría integrarse subida de archivos)
-- P1: Carga de fotos de productos por archivo (hoy por URL)
-- P2: Categorías desde el panel (crear/editar/borrar)
+- P1: Subir logo definitivo (reemplazar `logo_url` en `catalog.js`)
+- P1: Fotos reales de los productos (reemplazar las URLs de muestra)
 - P2: Envíos y zonas de cobertura, horarios de atención reales (datos que el dueño debe aportar)
-- P2: Notificación al dueño cuando entra un pedido (hoy se ve en el panel)
+- P2: Si se necesita registro de pedidos nuevamente, reactivar el backend y el panel

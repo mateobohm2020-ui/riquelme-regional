@@ -5,13 +5,11 @@ import Lenis from "lenis";
 import { Toaster } from "sonner";
 import "@/App.css";
 import { CartProvider } from "@/context/CartContext";
-import { AuthProvider } from "@/context/AuthContext";
 import { Nav } from "@/components/Nav";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
 import Home from "@/pages/Home";
 import Catalogo from "@/pages/Catalogo";
-import Admin from "@/pages/Admin";
 
 class ErrorBoundary extends Component {
   constructor(props) {
@@ -72,22 +70,19 @@ export default function App() {
       <BrowserRouter>
         <ScrollToTop />
         <SmoothScroll />
-        <AuthProvider>
-          <CartProvider>
-            <div className="grain min-h-screen bg-forest text-cream">
-              <Nav />
-              <main>
-                <Routes>
-                  <Route path="/" element={<Home />} />
-                  <Route path="/catalogo" element={<Catalogo />} />
-                  <Route path="/admin" element={<Admin />} />
-                </Routes>
-              </main>
-              <Footer />
-              <CartDrawer />
-            </div>
-          </CartProvider>
-        </AuthProvider>
+        <CartProvider>
+          <div className="grain min-h-screen bg-forest text-cream">
+            <Nav />
+            <main>
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/catalogo" element={<Catalogo />} />
+              </Routes>
+            </main>
+            <Footer />
+            <CartDrawer />
+          </div>
+        </CartProvider>
         <Toaster position="bottom-center" theme="dark" richColors />
       </BrowserRouter>
     </ErrorBoundary>

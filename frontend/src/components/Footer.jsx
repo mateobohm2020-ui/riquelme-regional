@@ -54,9 +54,7 @@ export const Footer = () => {
             <MessageCircle size={15} /> +54 9 264 453-8202
           </a>
           <p className="text-sm text-emerald-100/70">San Juan, República Argentina</p>
-          <Link to="/admin" data-testid="admin-access-btn" className="mt-2 w-fit font-mono text-[10px] tracking-[0.25em] text-gold/50 underline-offset-4 hover:text-gold hover:underline">
-            ADMINISTRACIÓN
-          </Link>
+
         </div>
       </div>
 

@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { useRef } from "react";
+import { Link } from "react-router-dom";
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from "framer-motion";
 import { ArrowRight, MessageCircle, Sprout, Flame, PackageCheck } from "lucide-react";
-import { api, useSettings, waNumberIntl } from "../lib/api";
+import { useSettings, waNumberIntl } from "../lib/api";
+import { CATEGORIES, PRODUCTS } from "../data/catalog";
 import { useCart } from "../context/CartContext";
 import { Marquee } from "../components/Marquee";
 import { Monogram } from "../components/Monogram";
@@ -76,7 +77,6 @@ function RotatingSeal() {
 }
 
 function Hero() {
-  const navigate = useNavigate();
   const { setIsOpen } = useCart();
   const frameRef = useRef(null);
   const mx = useMotionValue(0.5);
@@ -213,13 +213,8 @@ function Hero() {
 }
 
 function CategoriesSection() {
-  const [categories, setCategories] = useState([]);
-  const [products, setProducts] = useState([]);
-
-  useEffect(() => {
-    api.get("/categories").then(({ data }) => setCategories(data)).catch(() => {});
-    api.get("/products").then(({ data }) => setProducts(data)).catch(() => {});
-  }, []);
+  const categories = CATEGORIES;
+  const products = PRODUCTS;
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-24 lg:py-32">

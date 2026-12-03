@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { X, Minus, Plus, Trash2, MessageCircle, ShoppingBag } from "lucide-react";
 import { toast } from "sonner";
-import { api, formatARS, getApiError, useSettings, waNumberIntl } from "../lib/api";
+import { formatARS, useSettings, waNumberIntl } from "../lib/api";
 import { useCart } from "../context/CartContext";
 
 export const CartDrawer = () => {
@@ -12,7 +12,6 @@ export const CartDrawer = () => {
   const [name, setName] = useState("");
   const [address, setAddress] = useState("");
   const [notes, setNotes] = useState("");
-  const [sending, setSending] = useState(false);
 
   const intlNumber = waNumberIntl(settings?.whatsapp_number);
 
@@ -21,27 +20,15 @@ export const CartDrawer = () => {
     return `Hola Don Riquelme! Quisiera encargar los siguientes productos regionales:\n\n${lines}\n\n*Total Estimado: ${formatARS(total)}*\n\nNombre de contacto: ${name || "-"}\nDirección / Ciudad: ${address || "-"}\nNotas: ${notes || "-"}`;
   };
 
-  const submit = async () => {
+  const submit = () => {
     if (!items.length) {
       toast.error("Tu pedido está vacío");
       return;
     }
-    setSending(true);
-    try {
-      await api.post("/orders", {
-        items: items.map((i) => ({ product_id: i.id, name: i.name, price: i.price, quantity: i.qty })),
-        customer_name: name,
-        customer_address: address,
-        notes,
-      });
-      window.open(`https://wa.me/${intlNumber}?text=${encodeURIComponent(buildMessage())}`, "_blank");
-      toast.success("¡Pedido enviado! Abrimos WhatsApp para que lo confirmes.");
-      clear();
-      setIsOpen(false);
-    } catch (e) {
-      toast.error(getApiError(e));
-    }
-    setSending(false);
+    window.open(`https://wa.me/${intlNumber}?text=${encodeURIComponent(buildMessage())}`, "_blank");
+    toast.success("¡Abrimos WhatsApp con tu pedido listo para enviar!");
+    clear();
+    setIsOpen(false);
   };
 
   return (
@@ -163,14 +150,13 @@ export const CartDrawer = () => {
                   <button
                     data-testid="cart-whatsapp-submit-btn"
                     onClick={submit}
-                    disabled={sending}
-                    className="flex items-center justify-center gap-2.5 rounded-full bg-wa px-6 py-4 font-mono text-xs font-bold tracking-[0.15em] text-forest transition-all hover:brightness-110 hover:scale-[1.02] disabled:opacity-50"
+                    className="flex items-center justify-center gap-2.5 rounded-full bg-wa px-6 py-4 font-mono text-xs font-bold tracking-[0.15em] text-forest transition-all hover:brightness-110 hover:scale-[1.02]"
                   >
                     <MessageCircle size={16} />
-                    {sending ? "ENVIANDO..." : "CONFIRMAR PEDIDO POR WHATSAPP"}
+                    CONFIRMAR PEDIDO POR WHATSAPP
                   </button>
                   <p className="text-center font-mono text-[9px] tracking-[0.15em] text-emerald-100/40">
-                    SE ENVÍA AL {intlNumber ? `+${intlNumber}` : "264 453-8202"}
+                    SE ENVÍA AL +{intlNumber}
                   </p>
                 </div>
               </div>
