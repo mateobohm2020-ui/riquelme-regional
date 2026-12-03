@@ -1,0 +1,33 @@
+import { createContext, useContext, useEffect, useState } from "react";
+import { api } from "../lib/api";
+
+const AuthContext = createContext(null);
+export const useAuth = () => useContext(AuthContext);
+
+// user: undefined = checking session, false = guest, object = admin logged in
+export function AuthProvider({ children }) {
+  const [user, setUser] = useState(undefined);
+
+  useEffect(() => {
+    api
+      .get("/auth/me")
+      .then(({ data }) => setUser(data))
+      .catch(() => setUser(false));
+  }, []);
+
+  const login = async (email, password) => {
+    const { data } = await api.post("/auth/login", { email, password });
+    setUser(data);
+    return data;
+  };
+
+  const logout = async () => {
+    try {
+      await api.post("/auth/logout");
+    } finally {
+      setUser(false);
+    }
+  };
+
+  return <AuthContext.Provider value={{ user, login, logout }}>{children}</AuthContext.Provider>;
+}

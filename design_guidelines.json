@@ -1,0 +1,316 @@
+{
+  "project_name": "PRODUCTOS REGIONALES DON RIQUELME",
+  "app_type": "hybrid_fullstack (Artisanal Luxury Food Brand + Catalog Store + WhatsApp Checkout + Admin Control Panel)",
+  "origin_context": "San Juan, Cuyo, Argentina — terroir of desert sun, pure Andes meltwater, ancient olive groves, and ancestral copper-kettle fruit preserves",
+  "design_vision": "Awwwards Site of the Day / Luxury Bodega style. Merges the tactile warmth of Argentine heritage pantry labels with Swiss editorial layout precision, deep mineral olive tones, warm gilded accents (#C6A24D), and museum-like archival typography.",
+  "creative_combinations": [
+    "Old-world Cuyo bodega typography & hand-engraved monogram emblems",
+    "Swiss editorial asymmetry with visible 1px hairline brass grid structure",
+    "Tactile paper and dark mineral depth with kinetic line reveals and Lenis momentum scroll"
+  ],
+  "typography": {
+    "font_strategy": "Editorial Bodega & Archival Monospace Pairing",
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap",
+    "primary_headline_font": "'Bodoni Moda', serif",
+    "subheading_display_font": "'Cinzel', serif",
+    "body_font": "'Plus Jakarta Sans', sans-serif",
+    "technical_metadata_font": "'Space Mono', monospace",
+    "scale_hierarchy": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-serif tracking-tight leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-serif tracking-tight leading-tight",
+      "category_h3": "text-xl sm:text-2xl font-serif tracking-normal",
+      "eyebrow_label": "text-xs uppercase font-mono tracking-[0.25em] text-[#D8B459]",
+      "body_lead": "text-base sm:text-lg text-emerald-100/80 leading-relaxed font-sans",
+      "body_standard": "text-sm sm:text-base text-emerald-100/70 leading-relaxed",
+      "card_meta": "text-xs font-mono tracking-wider text-emerald-200/60"
+    }
+  },
+  "colors": {
+    "palette_name": "Don Riquelme Olive Terroir & Andean Gold",
+    "dominant_background": "#07170E",
+    "surface_cards": "#0B2115",
+    "surface_subtle": "#112B1D",
+    "brand_deep_green": "#0B2115",
+    "brand_gold_primary": "#C6A24D",
+    "brand_gold_light": "#E5CA7E",
+    "brand_gold_muted": "#8A6F2D",
+    "neutral_chalk_white": "#F6F5EE",
+    "neutral_parchment_tint": "#EFECE1",
+    "neutral_muted_gray": "#7C8D80",
+    "accent_chili_red": "#B33E26",
+    "border_gold_subtle": "rgba(198, 162, 77, 0.22)",
+    "border_emerald_subtle": "rgba(43, 85, 61, 0.35)",
+    "whatsapp_emerald": "#25D366",
+    "surface_elevation_rules": {
+      "header_glass": "bg-[#07170E]/85 backdrop-blur-xl border-b border-[#C6A24D]/20 shadow-[0_12px_36px_rgba(0,0,0,0.45)]",
+      "product_card": "bg-gradient-to-b from-[#0F281A] to-[#0A1D13] border border-[#C6A24D]/25 rounded-xl hover:border-[#E5CA7E]/70 transition-all duration-300",
+      "curated_modal": "bg-[#0A1E14] border border-[#C6A24D]/35 rounded-2xl shadow-[0_24px_80px_rgba(0,0,0,0.85)]",
+      "admin_panel": "bg-[#06120B] border-r border-[#C6A24D]/15 text-[#F6F5EE]"
+    }
+  },
+  "brand_identity_assets": {
+    "brand_name": "PRODUCTOS REGIONALES DON RIQUELME",
+    "short_brand": "DON RIQUELME",
+    "tagline": "Tradición, calidad y sabor en cada producto",
+    "origin_location": "San Juan, República Argentina",
+    "whatsapp_phone": "2644538202",
+    "whatsapp_international": "542644538202",
+    "whatsapp_url_prefix": "https://wa.me/542644538202?text=",
+    "monogram_svg_spec": "Deliberate handcrafted SVG crest with dual concentric golden rings (outer solid 1.5px, inner dashed 1px), interlocking serifs 'D' and 'R', 8-pointed Andean olive star top apex, and year 'EST. 1984' or 'SAN JUAN - CUYO'. Rendered as clean inline SVG component ready for logo replacement.",
+    "favicon_treatment": "Golden DR Monogram round seal against deep olive #07170E"
+  },
+  "curated_image_assets": {
+    "hero_banner": {
+      "url": "https://images.unsplash.com/photo-1652282565092-874e3a9c67b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxncmVlbiUyMG9saXZlcyUyMGJvd2x8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Tradición olivícola Don Riquelme - Aceitunas seleccionadas a mano en cuenco rústico de madera",
+      "role": "Hero Section Spotlight Presentation"
+    },
+    "category_aceitunas": [
+      {
+        "id": "aceitunas-dulces",
+        "name": "Aceitunas Dulces Artesanales",
+        "category": "ACEITUNAS",
+        "price_ars": 4800,
+        "weight": "800g escurrido",
+        "badge": "Edición Limitada",
+        "description": "Receta tradicional de los valles sanjuaninos. Maceradas pacientemente en almíbar especiado con toques de canela y clavo, logrando un equilibrio agridulce noble para tablas gourmet.",
+        "url": "https://images.unsplash.com/photo-1706378398576-57a21244ef7a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxncmVlbiUyMG9saXZlcyUyMGJvd2x8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "aceitunas-aji",
+        "name": "Aceitunas al Ají Criollo & Pimentón",
+        "category": "ACEITUNAS",
+        "price_ars": 4500,
+        "weight": "850g frasco",
+        "badge": "Favorito Cuyano",
+        "description": "Variedad Arauco carnosa marinada en aceite de primera prensa con trozos de ají calahorra secado al sol y hojas de laurel silvestre.",
+        "url": "https://images.unsplash.com/photo-1708949124687-8de24592d365?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHw0fHxncmVlbiUyMG9saXZlcyUyMGJvd2x8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "aceitunas-morron",
+        "name": "Aceitunas Rellenas con Morrón Asado",
+        "category": "ACEITUNAS",
+        "price_ars": 5200,
+        "weight": "800g frasco",
+        "badge": "Tradición Riquelme",
+        "description": "Descarozadas a mano y rellenas con pimiento morrón asado a fuego lento en salmuera suave al punto de sal marina de puna.",
+        "url": "https://images.unsplash.com/photo-1622341357129-c460d41da93d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwzfHxncmVlbiUyMG9saXZlcyUyMGJvd2x8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "category_dulces": [
+      {
+        "id": "dulce-membrillo-pan",
+        "name": "Dulce de Membrillo Rubio Sanjuanino",
+        "category": "DULCES ARTESANALES",
+        "price_ars": 4200,
+        "weight": "750g barra artesanal",
+        "badge": "Denominación de Origen",
+        "description": "Elaborado con membrillos seleccionados cocidos en pailas de cobre con azúcar justa, color ámbar cristalino y textura firme inolvidable.",
+        "url": "https://images.unsplash.com/photo-1645871317023-00ca188755de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwzfHxhcnRpc2FuYWwlMjBqYW0lMjBqYXJ8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "dulce-alcayota-nueces",
+        "name": "Dulce de Alcayota con Nueces de Calingasta",
+        "category": "DULCES ARTESANALES",
+        "price_ars": 4900,
+        "weight": "450g frasco vidrio",
+        "badge": "Joya Cordillerana",
+        "description": "Hebras doradas de alcayota cuyana confitadas con tropezones crocantes de nueces peladas a mano de la precordillera de Calingasta.",
+        "url": "https://images.unsplash.com/photo-1691480208637-6ed63aac6694?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHxhcnRpc2FuYWwlMjBqYW0lMjBqYXJ8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "mermelada-higos-blancos",
+        "name": "Mermelada de Higos Blancos en Almíbar",
+        "category": "DULCES ARTESANALES",
+        "price_ars": 4600,
+        "weight": "500g frasco vidrio",
+        "badge": "Cosecha Temprana",
+        "description": "Higos enteros cosechados en el valle del Tulum macerados en almíbar denso con aromas a vainilla natural y limón sutil.",
+        "url": "https://images.unsplash.com/photo-1632848129232-f816b590e5e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxhcnRpc2FuYWwlMjBqYW0lMjBqYXJ8ZW58MHx8fHwxNzk2MzExNDIxfDA&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "category_picles": [
+      {
+        "id": "picles-mixtos-vinagre",
+        "name": "Picles Mixtos Crocantes en Vinagre de Manzana",
+        "category": "PICLES Y CONSERVAS",
+        "price_ars": 4100,
+        "weight": "650g frasco",
+        "badge": "Receta Ancestral",
+        "description": "Zanahorias de huerta, coliflor, pepinillos y cebollitas perla encurtidos con vinagre artesanal aromático y granos de pimienta negra.",
+        "url": "https://images.unsplash.com/photo-1612151387873-c8ac8578d4cb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxwaWNrbGVkJTIwdmVnZXRhYmxlcyUyMGphcnxlbnwwfHx8fDE3OTYzMTE0Mjh8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "berenjenas-escabeche-oliva",
+        "name": "Berenjenas al Escabeche en Puro Aceite de Oliva",
+        "category": "PICLES Y CONSERVAS",
+        "price_ars": 4700,
+        "weight": "600g frasco",
+        "badge": "Bestseller Don Riquelme",
+        "description": "Tiernas láminas de berenjena desaguadas con sal gruesa, perfumadas con orégano fresco de montaña, ajo morado y ají molido suave.",
+        "url": "https://images.unsplash.com/photo-1760368104013-3a52a7f4e07b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHw0fHxwaWNrbGVkJTIwdmVnZXRhYmxlcyUyMGphcnxlbnwwfHx8fDE3OTYzMTE0Mjh8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "tomates-secos-oliva-hierbas",
+        "name": "Tomates Secados al Sol en Aceite de Oliva Extra Virgen",
+        "category": "PICLES Y CONSERVAS",
+        "price_ars": 5400,
+        "weight": "480g frasco",
+        "badge": "Selección Oro",
+        "description": "Tomates perita sanjuaninos hidratados en vino blanco Torrontés y reposados en aceite virgen extra con romero y tomillo silvestre.",
+        "url": "https://images.unsplash.com/photo-1788517810996-e4fe31aab066?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxwaWNrbGVkJTIwdmVnZXRhYmxlcyUyMGphcnxlbnwwfHx8fDE3OTYzMTE0Mjh8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "interactive_flows": {
+    "hero_experience": {
+      "staggered_lines": [
+        "SABORES DEL VALLE DE SAN JUAN",
+        "PRODUCTOS REGIONALES",
+        "DON RIQUELME"
+      ],
+      "hero_ctas": [
+        {
+          "label": "VER PRODUCTOS",
+          "action": "smooth_scroll_to_catalog",
+          "test_id": "hero-cta-ver-productos",
+          "style": "bg-[#C6A24D] text-[#07170E] font-semibold tracking-wider hover:bg-[#E5CA7E] px-8 py-4 rounded-full transition-transform hover:scale-105"
+        },
+        {
+          "label": "HACER MI PEDIDO",
+          "action": "open_cart_or_direct_whatsapp",
+          "test_id": "hero-cta-hacer-pedido",
+          "style": "border-2 border-[#C6A24D] text-[#F6F5EE] hover:bg-[#C6A24D]/10 px-8 py-4 rounded-full transition-transform hover:scale-105"
+        }
+      ]
+    },
+    "catalog_navigation": {
+      "categories": [
+        { "key": "ALL", "label": "TODOS LOS PRODUCTOS", "count": 9 },
+        { "key": "ACEITUNAS", "label": "ACEITUNAS", "count": 3 },
+        { "key": "DULCES ARTESANALES", "label": "DULCES ARTESANALES", "count": 3 },
+        { "key": "PICLES Y CONSERVAS", "label": "PICLES Y CONSERVAS", "count": 3 }
+      ],
+      "filters_and_search": "Búsqueda en vivo por nombre o ingrediente con contador de resultados instantáneo y badge de categorías activas"
+    },
+    "order_whatsapp_pipeline": {
+      "concept": "Modern Direct-To-Artisan WhatsApp Ordering",
+      "steps": [
+        "1. Cliente explora catálogo con fotografías de alta definición y pesos exactos",
+        "2. Agrega ítems al pedido con controles de cantidad (+ / -)",
+        "3. Drawer lateral o modal flotante de Carrito Don Riquelme muestra subtotal ARS",
+        "4. Botón 'CONFIRMAR PEDIDO POR WHATSAPP' genera mensaje formal codificado",
+        "5. Envía pedido directamente a wa.me/542644538202 con detalle: Hola Don Riquelme! Quisiera encargar los siguientes productos regionales..."
+      ],
+      "prefilled_whatsapp_template": "Hola Don Riquelme! Quisiera encargar los siguientes productos regionales:\n\n{ITEMS_LIST}\n\n*Total Estimado: ${TOTAL_ARS}*\n\nNombre de contacto: {NOMBRE}\nDirección / Ciudad: {DIRECCION}\nNotas: {NOTAS}"
+    },
+    "admin_panel": {
+      "route": "/admin or secret toggle in footer/header",
+      "capabilities": [
+        "Autenticación simple de dueño (clave configurable por defecto 'donriquelme2025')",
+        "Gestor de Catálogo: Editar precios ARS, habilitar/pausar stock, editar descripciones",
+        "Añadir nuevo producto regional a cualquiera de las 3 categorías",
+        "Selector de Logo Provisorio vs Subir Imagen de Marca (con preview en tiempo real)",
+        "Registro y simulación de pedidos recibidos con estado (Pendiente, En Preparación, Despachado)",
+        "Configuración del número de WhatsApp oficial (por defecto 2644538202)"
+      ]
+    }
+  },
+  "layout_sections": [
+    {
+      "name": "TopAnnouncementRibbon",
+      "description": "Delgado cintillo dorado con tipografía monospace: 'ENVIOS DESDE SAN JUAN A TODO EL PAÍS • ATENCIÓN PERSONALIZADA POR WHATSAPP • COSECHA ARTESANAL 2025'"
+    },
+    {
+      "name": "EditorialHeaderNav",
+      "description": "Barra de navegación flotante de cristal esmerilado verde (#07170E/85). Izquierda: Monograma 'DR' + 'DON RIQUELME'. Centro: Enlaces ('Catálogo', 'Aceitunas', 'Dulces', 'Conservas', 'Nuestra Historia'). Derecha: Acceso rápido a WhatsApp + Botón de Pedido Flotante con contador numérico + Switch de Modo Admin discreto."
+    },
+    {
+      "name": "KineticHeroSection",
+      "description": "Composición asimétrica de alto impacto. Lado izquierdo: Eyebrow en oro viejo, tipografía serif Bodoni Moda en 3 líneas animadas con framer-motion, tagline oficial 'Tradición, calidad y sabor en cada producto', botones gemelos 'VER PRODUCTOS' y 'HACER MI PEDIDO', sellos de garantía (100% Natural, Valle de Tulum, Sin Conservantes Artificiales). Lado derecho: Spotlight con marco ovalado biselado en bronce y sombra ambiental que realza el cuenco rústico de aceitunas maceradas."
+    },
+    {
+      "name": "SlowEditorialMarquee",
+      "description": "Cinta continua ultralenta con tipografía Cinzel y Bodoni Moda: 'ACEITUNAS DULCES • MEMBRILLO RUBIO SANJUANINO • BERENJENAS EN OLIVA • HIGOS EN ALMÍBAR • ALCAYOTA CON NUECES • PICLES ARTESANALES' separadas por estrellas andinas en oro."
+    },
+    {
+      "name": "ProductCatalogSection",
+      "description": "El corazón de la tienda. Pestañas elegantes por categoría (ACEITUNAS / DULCES ARTESANALES / PICLES Y CONSERVAS), barra de búsqueda en tiempo real, cuadrícula de productos con tratamiento de fotografía recortada sobre pedestal oscuro, detalles de peso en frasco, etiquetas de denominación regional, precios claros en pesos argentinos, y botón 'Agregar al Pedido'."
+    },
+    {
+      "name": "TerroirStorySection",
+      "description": "Bloque editorial con estética de catálogo de bodega boutique: 'El secreto del sol y el agua andina'. Destaca los 3 pilares de Don Riquelme: Cosecha Manual, Paciencia en Pailas de Cobre, Envasado en Origen San Juan."
+    },
+    {
+      "name": "WhatsAppOrderDrawer",
+      "description": "Panel lateral deslizable (Radix Dialog/Drawer o framer-motion) con resumen de ítems, cálculo automático del total, campo para nombre/dirección, y botón verde pulsante de WhatsApp que dispara el pedido al 2644538202."
+    },
+    {
+      "name": "AdminControlDrawerOrModal",
+      "description": "Panel protegido para Don Riquelme donde puede actualizar precios de aceitunas, dulces y conservas en caliente, agregar un nuevo producto y verificar el número receptor de pedidos."
+    },
+    {
+      "name": "BodegaFooter",
+      "description": "Pie de página monumental en verde profundo y oro. Gran tipografía 'DON RIQUELME' en display de 10vw con opacidad sutil en el fondo, datos de contacto oficiales (San Juan, Cuyo, Argentina, WhatsApp +54 9 264 453-8202), horarios de atención, accesos directos al catálogo y créditos de artesanía regional."
+    }
+  ],
+  "accessibility_and_testing": {
+    "data_testid_manifest": [
+      "header-brand-logo",
+      "nav-link-catalog",
+      "nav-link-aceitunas",
+      "nav-link-dulces",
+      "nav-link-conservas",
+      "nav-cart-trigger",
+      "hero-title",
+      "hero-tagline",
+      "hero-cta-ver-productos",
+      "hero-cta-hacer-pedido",
+      "category-tab-all",
+      "category-tab-aceitunas",
+      "category-tab-dulces",
+      "category-tab-picles",
+      "catalog-search-input",
+      "product-card-aceitunas-dulces",
+      "product-card-aceitunas-aji",
+      "product-card-aceitunas-morron",
+      "product-card-dulce-membrillo-pan",
+      "product-card-dulce-alcayota-nueces",
+      "product-card-mermelada-higos-blancos",
+      "product-card-picles-mixtos-vinagre",
+      "product-card-berenjenas-escabeche-oliva",
+      "product-card-tomates-secos-oliva-hierbas",
+      "product-add-to-cart-btn",
+      "cart-drawer",
+      "cart-item-increment",
+      "cart-item-decrement",
+      "cart-item-remove",
+      "cart-total-price",
+      "cart-customer-name-input",
+      "cart-customer-city-input",
+      "cart-whatsapp-submit-btn",
+      "admin-access-btn",
+      "admin-login-modal",
+      "admin-password-input",
+      "admin-login-submit-btn",
+      "admin-product-table",
+      "admin-update-price-btn",
+      "admin-add-product-btn",
+      "footer-whatsapp-link"
+    ],
+    "wcag_aa_compliance": {
+      "contrast_standard": "Gold text on deep emerald (#C6A24D on #07170E) exceeds 4.8:1; Chalk white (#F6F5EE on #07170E) exceeds 14.5:1",
+      "reduced_motion": "All framer-motion variants gracefully fall back to opacity fades when prefers-reduced-motion is active"
+    }
+  },
+  "instructions_to_main_agent": [
+    "You are working with React (.js / .jsx) files. Do NOT create or rename files to .tsx or .ts.",
+    "Implement the Google Fonts Bodoni Moda, Cinzel, Plus Jakarta Sans, and Space Mono in /app/frontend/public/index.html or @import in index.css.",
+    "Ensure the hero has the exact required Spanish texts: Title: 'PRODUCTOS REGIONALES DON RIQUELME', Tagline: 'Tradición, calidad y sabor en cada producto', CTA buttons 'VER PRODUCTOS' and 'HACER MI PEDIDO'.",
+    "Ensure independent category tabs exist for ACEITUNAS (with Aceitunas dulces, Aceitunas ají, Aceitunas morrón explicitly featured), DULCES ARTESANALES (membrillo rubio, alcayota con nuez, higos), and PICLES Y CONSERVAS (berenjenas en oliva, picles mixtos, tomates secos).",
+    "WhatsApp phone is strictly 2644538202 (Argentina). International link format is wa.me/542644538202 with pre-filled message encoding cart items, quantities and subtotal.",
+    "The admin panel must allow logging in with password 'donriquelme2025', updating prices in ARS, toggling availability, adding new products, and testing WhatsApp notification preview.",
+    "Include an interactive cart drawer with live badge count in header, quantity adjustment (+/-), and instant checkout button directly opening WhatsApp in a new tab.",
+    "All key interactive elements MUST have the listed `data-testid` attributes."
+  ]
+}
